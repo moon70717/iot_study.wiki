@@ -8,3 +8,4 @@ enum으로 생성을 하여야 쓸수있다
 		this.name=name;
 	}
 * 요렇게!
+* values()로 해당하는 enum의 값들을 반환받을수 있다.
